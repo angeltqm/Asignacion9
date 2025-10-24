@@ -35,7 +35,7 @@ public class Ejercicio3Iterativa {
         }
     }
     public static void main(String[] args){
-        File raiz = new File("//Ruta//");
+        File raiz = new File("//Ruta//.");
         listarIterativo(raiz);
     }
 }
